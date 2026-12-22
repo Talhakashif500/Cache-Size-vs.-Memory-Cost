@@ -1,0 +1,12 @@
+
+test_average_memory (test_project.TestProject2.test_average_memory) ... ok
+test_cost_at_optimum (test_project.TestProject2.test_cost_at_optimum) ... ok
+test_leak_contribution (test_project.TestProject2.test_leak_contribution) ... ok
+test_memory_integral (test_project.TestProject2.test_memory_integral) ... ok
+test_optimum_derivative_zero (test_project.TestProject2.test_optimum_derivative_zero) ... ok
+test_second_derivative_positive (test_project.TestProject2.test_second_derivative_positive) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.000s
+
+OK
